@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Overview | WorkVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="overview">
+  <div class="app-layout">
+
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="" onerror="this.style.display='none'">
+        <span>WorkVerse</span>
+      </a>
+
+      <p class="nav-label">WORKSPACE</p>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-page="overview"><span class="nav-icon">⌂</span>Overview</a>
+        <a href="applications.html" data-page="applications"><span class="nav-icon">▤</span>Applications</a>
+        <a href="interviews.html" data-page="interviews"><span class="nav-icon">◷</span>Interviews</a>
+        <a href="offers.html" data-page="offers"><span class="nav-icon">✉</span>Offers</a>
+        <a href="insights.html" data-page="insights"><span class="nav-icon">▥</span>Insights</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="settings.html" data-page="settings"><span class="nav-icon">⚙</span>Settings</a>
+        <button class="nav-logout" type="button" data-logout>
+          <span class="nav-icon">↪</span>Log out
+        </button>
+        <div class="sidebar-user">
+          <div class="avatar" data-user-initials>W</div>
+          <div>
+            <strong data-user-name>WorkVerse User</strong>
+            <span data-user-email>Local demo account</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">WORKVERSE / OVERVIEW</p>
+          <h1>Your overview</h1>
+          <p class="muted">Welcome to your job-search home page.</p>
+        </div>
+        <a class="profile-chip" href="settings.html">
+          <span class="avatar" data-user-initials>W</span>
+          <span data-user-name>WorkVerse User</span>
+        </a>
+      </header>
+
+      <section class="welcome-panel">
+        <div>
+          <p class="eyebrow light-eyebrow">YOUR JOB SEARCH, AT A GLANCE</p>
+          <h2>One step closer to what's next.</h2>
+          <p>Keep track of your progress and make your next move with confidence.</p>
+          <a class="button white-button" href="applications.html">
+            View applications <span>→</span>
+          </a>
+        </div>
+        <div class="welcome-art">
+          <img src="images/briefcase.png" alt="" onerror="this.style.display='none'">
+          <div class="decorative-orbit"></div>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-top"><span>Total applications</span><span class="stat-icon violet">▤</span></div>
+          <strong id="stat-total">0</strong>
+          <small>Jobs you're tracking</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Interviews</span><span class="stat-icon blue">◷</span></div>
+          <strong id="stat-interviews">0</strong>
+          <small>Interview-stage applications</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Offers</span><span class="stat-icon green">✉</span></div>
+          <strong id="stat-offers">0</strong>
+          <small>Offers received</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Response rate</span><span class="stat-icon amber">↗</span></div>
+          <strong id="stat-response">0%</strong>
+          <small>Applications with a response</small>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Recent applications</h2>
+              <p class="muted">Your latest activity.</p>
+            </div>
+            <a class="text-link" href="applications.html">See all →</a>
+          </div>
+          <div id="overview-recent" class="compact-list"></div>
+          <p class="empty-state" id="overview-empty">
+            Your job search starts here. Add your first application to see it here.
+          </p>
+        </article>
+
+        <article class="panel next-step-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Keep moving</h2>
+              <p class="muted">A few useful shortcuts.</p>
+            </div>
+          </div>
+          <a class="shortcut" href="applications.html">
+            <span class="shortcut-icon">＋</span>
+            <span><strong>Add an application</strong><small>Save a role you're interested in.</small></span>
+            <span>→</span>
+          </a>
+          <a class="shortcut" href="interviews.html">
+            <span class="shortcut-icon">◷</span>
+            <span><strong>Prepare for an interview</strong><small>Review your interview schedule.</small></span>
+            <span>→</span>
+          </a>
+          <a class="shortcut" href="insights.html">
+            <span class="shortcut-icon">▥</span>
+            <span><strong>Check your progress</strong><small>See your job-search insights.</small></span>
+            <span>→</span>
+          </a>
+        </article>
+      </section>
+
+      <footer class="footer">WorkVerse <span>•</span> Your job search, in one place.</footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights | WorkVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="insights">
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="" onerror="this.style.display='none'">
+        <span>WorkVerse</span>
+      </a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-page="overview"><span class="nav-icon">⌂</span>Overview</a>
+        <a href="applications.html" data-page="applications"><span class="nav-icon">▤</span>Applications</a>
+        <a href="interviews.html" data-page="interviews"><span class="nav-icon">◷</span>Interviews</a>
+        <a href="offers.html" data-page="offers"><span class="nav-icon">✉</span>Offers</a>
+        <a href="insights.html" data-page="insights"><span class="nav-icon">▥</span>Insights</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a href="settings.html" data-page="settings"><span class="nav-icon">⚙</span>Settings</a>
+        <button class="nav-logout" type="button" data-logout><span class="nav-icon">↪</span>Log out</button>
+        <div class="sidebar-user">
+          <div class="avatar" data-user-initials>W</div>
+          <div><strong data-user-name>WorkVerse User</strong><span data-user-email>Local demo account</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">WORKVERSE / INSIGHTS</p>
+          <h1>Insights</h1>
+          <p class="muted">A simple picture of your job-search progress.</p>
+        </div>
+        <a class="profile-chip" href="settings.html">
+          <span class="avatar" data-user-initials>W</span>
+          <span data-user-name>WorkVerse User</span>
+        </a>
+      </header>
+
+      <section class="stats-grid insight-stats">
+        <article class="stat-card">
+          <div class="stat-top"><span>Applications</span><span class="stat-icon violet">▤</span></div>
+          <strong id="insight-total">0</strong>
+          <small>Total roles tracked</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Response rate</span><span class="stat-icon blue">↗</span></div>
+          <strong id="insight-response">0%</strong>
+          <small>Interview, offer, or rejection</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Interview rate</span><span class="stat-icon green">◷</span></div>
+          <strong id="insight-interview-rate">0%</strong>
+          <small>Applications reaching interview</small>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Application breakdown</h2>
+              <p class="muted">How your current applications are progressing.</p>
+            </div>
+          </div>
+          <div id="status-breakdown" class="breakdown-list"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Helpful reminders</h2>
+              <p class="muted">Small actions that keep your search moving.</p>
+            </div>
+          </div>
+          <div class="reminder-list">
+            <div class="reminder">
+              <span>01</span>
+              <div><strong>Follow up thoughtfully</strong><p>Review older applications and follow up when appropriate.</p></div>
+            </div>
+            <div class="reminder">
+              <span>02</span>
+              <div><strong>Keep your status current</strong><p>Update records after interviews, rejections, and offers.</p></div>
+            </div>
+            <div class="reminder">
+              <span>03</span>
+              <div><strong>Track what works</strong><p>Use your application history to notice patterns over time.</p></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <footer class="footer">WorkVerse <span>•</span> Your job search, in one place.</footer>
+    </main>
+  </div>
+</body>
+</html>

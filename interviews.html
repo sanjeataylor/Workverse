@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interviews | WorkVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="interviews">
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="" onerror="this.style.display='none'">
+        <span>WorkVerse</span>
+      </a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-page="overview"><span class="nav-icon">⌂</span>Overview</a>
+        <a href="applications.html" data-page="applications"><span class="nav-icon">▤</span>Applications</a>
+        <a href="interviews.html" data-page="interviews"><span class="nav-icon">◷</span>Interviews</a>
+        <a href="offers.html" data-page="offers"><span class="nav-icon">✉</span>Offers</a>
+        <a href="insights.html" data-page="insights"><span class="nav-icon">▥</span>Insights</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a href="settings.html" data-page="settings"><span class="nav-icon">⚙</span>Settings</a>
+        <button class="nav-logout" type="button" data-logout><span class="nav-icon">↪</span>Log out</button>
+        <div class="sidebar-user">
+          <div class="avatar" data-user-initials>W</div>
+          <div><strong data-user-name>WorkVerse User</strong><span data-user-email>Local demo account</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">WORKVERSE / INTERVIEWS</p>
+          <h1>Interviews</h1>
+          <p class="muted">Prepare for the conversations that move you forward.</p>
+        </div>
+        <a class="profile-chip" href="settings.html">
+          <span class="avatar" data-user-initials>W</span>
+          <span data-user-name>WorkVerse User</span>
+        </a>
+      </header>
+
+      <section class="page-intro">
+        <div class="intro-icon">◷</div>
+        <div>
+          <h2>Every conversation, organized.</h2>
+          <p class="muted">Applications marked Interview appear here. Add interview details in the notes field on the Applications page.</p>
+        </div>
+        <a class="button primary" href="applications.html">Manage applications</a>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Interview pipeline</h2>
+            <p class="muted">All applications currently in the interview stage.</p>
+          </div>
+          <span class="count-pill" id="interview-count">0 interviews</span>
+        </div>
+        <div id="interview-list" class="application-list"></div>
+        <p class="empty-state" id="interview-empty">No interviews tracked yet. Change an application's status to Interview to show it here.</p>
+      </section>
+
+      <footer class="footer">WorkVerse <span>•</span> Your job search, in one place.</footer>
+    </main>
+  </div>
+</body>
+</html>
