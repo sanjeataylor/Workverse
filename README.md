@@ -1,29 +1,6 @@
-WorkVerse is a job application tracking dashboard designed to help job seekers organize their job search in one place. 
-It tracks applications, monitors interviews, manages offers, and reviews job search progress.
+# WorkVerse
 
-Creation Date - January 2025
+**Initial Creation Date:** April 2022
 
-Built With
+WorkVerse is a job tracking website I developed to help users organize and manage their job search. It provides a place to keep track of job applications, companies, interviews, and job offers. The website is built with HTML, CSS, and JavaScript. It includes a dashboard with job tracking features, a login and account creation interface, and a clean layout designed to make managing applications easier.
 
-HTML5
-
-CSS
-
-JavaScript
-
-Browser Local Storage
-
-
-Project Structure
-
-WorkVerse/
-login.html
-index.html
-applications.html
-interviews.html
-offers.html
-insights.html
-settings.html
-style.css
-app.js
-images
